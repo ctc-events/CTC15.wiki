@@ -14,3 +14,5 @@ Ian github - https://github.com/watty62/abdn_air_quality
 Real time Air Quality Index - [https://aqicn.org/city/united-kingdom/aberdeen/](https://aqicn.org/city/united-kingdom/aberdeen/)
 
 Scottish Pollutant Release Inventory- [http://apps.sepa.org.uk/spripa/Search/ByLocalAuthority/Criteria.aspx](http://apps.sepa.org.uk/spripa/Search/ByLocalAuthority/Criteria.aspx)
+
+Scottish Pollutant Release Inventory (location of polluters) http://www.scottishairquality.scot/data/emissions
