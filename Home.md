@@ -7,6 +7,7 @@ Feinstaub - [http://united-kingdom.maps.luftdaten.info/#13/57.1482/-2.0792](http
 Pollution forecast - [https://uk-air.defra.gov.uk/forecasting/locations?q=aberdeen](https://uk-air.defra.gov.uk/forecasting/locations?q=aberdeen)
 
 Scottish air quality - [http://www.scottishairquality.scot/latest/](http://www.scottishairquality.scot/latest/)
+Looks like this is the "master" official data source and other sites are pulling from it.
 
 Ian github - https://github.com/watty62/abdn_air_quality
 
