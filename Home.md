@@ -20,3 +20,5 @@ Scottish Pollutant Release Inventory- [http://apps.sepa.org.uk/spripa/Search/ByL
 Scottish Pollutant Release Inventory (location of polluters) - http://www.scottishairquality.scot/data/emissions
 
 Aberdeen City traffic count for 2000 to 2017 - https://www.dft.gov.uk/traffic-counts/area.php?region=Scotland&la=Aberdeen+City
+
+OpenWeatherMap, API for open weather data - https://openweathermap.org/api
