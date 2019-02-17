@@ -5,7 +5,7 @@ A key component of the weekend was discussion around how data from sensors makes
 
 The data is sent from your sensor to your local wifi where it is sent onward to both Madavi and Luftdaten, and from there you can then pull down various maps, graphs and archived data. You can also gather up 'live' data from the last five minutes.
 
-Madavi-api[https://github.com/opendata-stuttgart/madavi-api](https://github.com/opendata-stuttgart/madavi-api)
+Madavi-api [https://github.com/opendata-stuttgart/madavi-api](https://github.com/opendata-stuttgart/madavi-api)
 
 Luftdaten-api [https://github.com/opendata-stuttgart/feinstaub-api](https://github.com/opendata-stuttgart/feinstaub-api) 
 
