@@ -4,7 +4,9 @@ A key component of the weekend was discussion around how data from sensors makes
  ![Twitter photo of schematic](https://pbs.twimg.com/media/Dzm_pi-WkAEyUWN.jpg)
 
 The data is sent from your sensor to your local wifi where it is sent onward to both Madavi and Luftdaten, and from there you can then pull down various maps, graphs and archived data. You can also gather up 'live' data from the last five minutes.
+
 Madavi-api [https://github.com/opendata-stuttgart/madavi-api](https://github.com/opendata-stuttgart/madavi-api)
+
 Luftdaten [https://luftdaten.info/en/home-en/](https://luftdaten.info/en/home-en/)
 
 ## Data Sources
