@@ -3,11 +3,14 @@ Welcome to the CTC15 wiki!
 A key component of the weekend was discussion around how data from sensors makes its way onto the network and then to the various collection sites. As part of our efforts to understand this, we put together a diagram of the information as we understand it.
  ![Twitter photo of schematic](https://pbs.twimg.com/media/Dzm_pi-WkAEyUWN.jpg)
 
+See also this [Twitter conversation](https://twitter.com/codethecity/status/1097118712514203649) about this, including the replies from Clean Air Eastbourne and Clean Air Sheffield. 
+
 The data is sent from your sensor to your local wifi where it is sent onward to both Madavi and Luftdaten, and from there you can then pull down various maps, graphs and archived data. You can also gather up 'live' data from the last five minutes.
 
 Madavi-api [https://github.com/opendata-stuttgart/madavi-api](https://github.com/opendata-stuttgart/madavi-api)
 
 Luftdaten-api [https://github.com/opendata-stuttgart/feinstaub-api](https://github.com/opendata-stuttgart/feinstaub-api) 
+
 
 ## Data Sources
 
