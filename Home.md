@@ -14,6 +14,8 @@ Luftdaten-api [https://github.com/opendata-stuttgart/feinstaub-api](https://gith
 
 ## Data Sources
 
+*Added 19-Feb-2019* MIDAS Historic Weather Open Data [http://www.ceda.ac.uk/blog/uk-weather-station-records-now-freely-available-to-all-midas-open/](http://www.ceda.ac.uk/blog/uk-weather-station-records-now-freely-available-to-all-midas-open/)
+
 DEFRA - [https://uk-air.defra.gov.uk/data/flat_files?site_id=ABD](https://uk-air.defra.gov.uk/data/flat_files?site_id=ABD)
 
 Feinstaub - [http://united-kingdom.maps.luftdaten.info/#13/57.1482/-2.0792](http://united-kingdom.maps.luftdaten.info/#13/57.1482/-2.0792)
